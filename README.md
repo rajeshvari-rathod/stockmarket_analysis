@@ -107,4 +107,4 @@ Note: If the dataset contains multiple companies, select or filter a particular 
 The main objective of this project is to understand stock market data, perform statistical analysis, identify price trends, analyze trading activity, and visualize financial information using Python.
 
 👨‍💻 Author
-rajeshvari
+Rajeshvari Rathod
